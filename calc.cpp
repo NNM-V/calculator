@@ -4,7 +4,7 @@
 
 using namespace std;
 
-pair<bool, double> Calc::Calculation(const std::vector<std::string> &rev_polish){
+pair<bool, double> Calc::Calculation(const std::vector<std::string>& rev_polish){
     std::stack<double> number;
     Utility utility;
 
@@ -22,14 +22,14 @@ pair<bool, double> Calc::Calculation(const std::vector<std::string> &rev_polish)
             number.pop();
 
             if(token == "+"){
-                number.push(num2+num1);
+                number.push(num2 + num1);
             }else if(token == "-"){
-                number.push(num2-num1);
+                number.push(num2 - num1);
             }else if(token == "*"){
-                number.push(num2*num1);
+                number.push(num2 * num1);
             }else if(token == "/"){
                 if (num1 != 0){
-                    number.push(num2/num1);
+                    number.push(num2 / num1);
                 }else {
                     cerr<<"Invalid input"<<endl;
                     return {false, 0};

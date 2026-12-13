@@ -1,15 +1,16 @@
 #include "convertInfix.h"
 #include "utility.h"
+#include <stack>
 
 using namespace std;
 
 //convert infix notation to reverse polish
 vector<string> convertInfix::infixToRPN(const vector<string>& input){
+    Utility utility;
     vector<std::string> output;
     stack<std::string> op;
     
     for(auto token : input){
-        Utility utility;
         //check if it is number
         if (utility.TryParse(token)){
             //push if it is number
@@ -84,7 +85,7 @@ vector<string> convertInfix::infixToRPN(const vector<string>& input){
     return adjustedOutput;
 }
 
-int convertInfix::Priority(const string &c){
+int convertInfix::Priority(const string& c){
     if(c == "^"){
         return 3;
     }

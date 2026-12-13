@@ -9,10 +9,8 @@
 class Calc{
     public:
         Calc(){}
-        ~Calc(){}
-
         void ResultHandler(bool, double);
-        std::pair<bool, double> Calculation(const std::vector<std::string> &rev_polish);
+        std::pair<bool, double> Calculation(const std::vector<std::string>& rev_polish);
 };
 
 #endif //_CALC_H

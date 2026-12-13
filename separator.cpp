@@ -1,9 +1,11 @@
 #include "separator.h"
+#include <sstream>
 
 using namespace std;
 
 vector<string> Separator::addSpace(const string& input){  
     ostringstream oss;
+
     //add space between string
     for (size_t i = 0; i < input.size(); ++i) {
         if (i > 0){
@@ -20,9 +22,9 @@ vector<string> Separator::addSpace(const string& input){
     }
     
     stringstream ss(oss.str());
-
     vector<std::string> v;
     string token;
+
     //divide input using space
     while(getline(ss,token,' ')){
         v.push_back(token);

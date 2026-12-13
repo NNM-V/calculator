@@ -2,8 +2,9 @@
 
 using namespace std;
 
-bool Utility::TryParse(const string &symbol){
+bool Utility::TryParse(const string& symbol){
     bool isNumber = false;
+
     for(char c: symbol)
     {
         if(!isdigit(c))
@@ -19,6 +20,6 @@ bool Utility::TryParse(const string &symbol){
     return isNumber;
 }
 
-bool Utility::isOperator(const std::string &c){
+bool Utility::isOperator(const string& c){
     return(c == "+" || c == "-" || c == "*" || c == "/");
 }

@@ -1,56 +1,53 @@
-#include <iostream>
-#include <vector>
-
 #include "calc.h"
 #include "convertInfix.h"
 #include "separator.h"
 #include "yesno.h"
+#include <iostream>
+#include <vector>
 
 using namespace std;
 
 int main() {
     cout << "Welcome to calculator app!\n";
+    string input;
+    Separator sep;
+    vector<string> space_input;
+    convertInfix cinfix;
+    vector<string> rev_polish;
+    Calc calc;
+    YesNo yn;
+    string closeApp;
 
     //continue while user input is "n"
     while (true) {
-        string input;
+        
         //get user input
-        while(true){
+        do{
             cout << "Input digit and operator: "<<endl;
             getline(cin,input);
-            if(input.empty()){
-                cout << "Empty Input"<<endl;
-            }else{
-                break;
-            }
-        }
+        }while(input.empty());
         
-        Separator sep;
+        
         //add space between number and operation
-        vector<string> space_input = sep.addSpace(input);
+        space_input = sep.addSpace(input);
            
-        convertInfix cinfix;
         //convert user input to reverse polish from infix notation
-        vector<string> rev_polish = cinfix.infixToRPN(space_input);
-        
+        rev_polish = cinfix.infixToRPN(space_input);
         //return to user input in case of error
         if(rev_polish.empty()){
             continue;
         }
         
-        Calc calc;
         //get calculation result from calc class
         auto [success, value] = calc.Calculation(rev_polish);
-
         if (success) {
-            std::cout << "Result:" << value << std::endl;
+            cout << "Result:" << value << endl;
         } else {
-            std::cerr << "Calculation failed!" << std::endl;
+            cerr << "Calculation failed!" << endl;
         }
         
         //ask user to continue the app 
-        YesNo yn;
-        string closeApp = yn.cont("Do you want to close the app?(y/n):",{"y","n"});
+        closeApp = yn.cont("Do you want to close the app?(y/n):",{"y","n"});
         if(closeApp == "n"){
             continue;
         }else if(closeApp == "y"){
