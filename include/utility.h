@@ -1,5 +1,5 @@
-#ifndef _UTILITY_H
-#define _UTILITY_H
+#ifndef INCLUDE_UTILITY_H
+#define INCLUDE_UTILITY_H
 
 #pragma once
 #include <string>
@@ -11,4 +11,4 @@ class Utility{
         bool isOperator(const std::string& c);
 };
 
-#endif //_UTILITY_H
+#endif //INCLUDE_UTILITY_H

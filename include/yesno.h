@@ -1,5 +1,5 @@
-#ifndef _YEESNO_H
-#define _YEESNO_H
+#ifndef INCLUDE_YEESNO_H
+#define INCLUDE_YEESNO_H
 
 #pragma once
 #include <string>
@@ -11,4 +11,4 @@ class YesNo{
         std::string cont(const std::string& message, const std::vector<std::string>& valid_string);
 };
 
-#endif //_YEESNO_H
+#endif //INCLUDE_YEESNO_H

@@ -1,5 +1,5 @@
-#ifndef _SEPARATOR_H
-#define _SEPARATOR_H
+#ifndef INCLUDE_SEPARATOR_H
+#define INCLUDE_SEPARATOR_H
 
 #pragma once
 #include <string>
@@ -11,4 +11,4 @@ class Separator{
         std::vector<std::string> addSpace(const std::string& input);
 };
 
-#endif //SEPARATOR_H
+#endif //INCLUDE_SEPARATOR_H

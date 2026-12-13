@@ -1,5 +1,5 @@
-#ifndef _CALC_H
-#define _CALC_H
+#ifndef INCLUDE_CALC_H
+#define INCLUDE_CALC_H
 
 #include <iostream>
 #include <vector>
@@ -13,4 +13,4 @@ class Calc{
         std::pair<bool, double> Calculation(const std::vector<std::string>& rev_polish);
 };
 
-#endif //_CALC_H
+#endif //INCLUDE_CALC_H

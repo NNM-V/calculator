@@ -1,5 +1,5 @@
-#ifndef _CONVERTINFIX_H
-#define _CONVERTINFIX_H
+#ifndef INCLUDE_CONVERTINFIX_H
+#define INCLUDE_CONVERTINFIX_H
 
 #pragma once
 #include <iostream>
@@ -12,4 +12,4 @@ class convertInfix{
         int Priority(const std::string& c);
 };
 
-#endif //_CONVERTINFIX_H
+#endif //INCLUDE_CONVERTINFIX_H
