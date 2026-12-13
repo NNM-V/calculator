@@ -12,7 +12,8 @@ Calculator that runs in a terminal with C++.
 - About the Project
 - Environment
 - Directory
-- How to Build
+- How to Build (Linux/Mac)
+- How to Build (Windows)
 - How to Use
 
 ## About the Project
@@ -41,7 +42,7 @@ Application will supports the four basic arithmetic operations of integer, decim
 ```
 
 ## How to Build (Linux/Mac)
-1.Clone the repository to your local environment.
+1.Clone the repository to your local environment on terminal.
 ```bash
     git clone https://github.com/NNM-V/calculator.git
 ```
@@ -56,6 +57,23 @@ Application will supports the four basic arithmetic operations of integer, decim
 4.Run program with command below:
 ```bash
     ./main
+```
+## How to Build (Windows)
+1.Clone the repository to your local environment on terminal or command prompt.
+```bash
+    git clone https://github.com/NNM-V/calculator.git
+```
+
+2.Move to the project directory on terminal.
+
+3.Build the program on your terminal with command below:
+```bash
+    make
+```
+
+4.Run program with command below:
+```bash
+    ./main.exe
 ```
 
 ## How to Use
