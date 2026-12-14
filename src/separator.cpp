@@ -3,7 +3,7 @@
 
 using namespace std;
 
-vector<string> Separator::addSpace(const string& input){  
+vector<string> separator::add_space(const string& input){  
     ostringstream oss;
 
     //add space between string

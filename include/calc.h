@@ -9,7 +9,7 @@
 class Calc{
     public:
         Calc(){}
-        std::pair<bool, double> Calculation(const std::vector<std::string>& rev_polish);
+        std::pair<bool, double> calculation(const std::vector<std::string>& rev_polish);
 };
 
 #endif //INCLUDE_CALC_H

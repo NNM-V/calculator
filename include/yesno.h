@@ -5,10 +5,10 @@
 #include <string>
 #include <vector>
 
-class YesNo{
+class Continue_Menu{
     public:
-        YesNo(){}
-        std::string cont(const std::string& message, const std::vector<std::string>& valid_string);
+        Continue_Menu(){}
+        std::string judge_continue(const std::string& message, const std::vector<std::string>& valid_string);
 };
 
 #endif //INCLUDE_YEESNO_H

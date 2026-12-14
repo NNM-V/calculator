@@ -2,7 +2,7 @@
 
 using namespace std;
 
-bool Utility::TryParse(const string& symbol){
+bool Utility::try_parse(const string& symbol){
     bool isNumber = false;
 
     for(char c: symbol)
@@ -20,6 +20,6 @@ bool Utility::TryParse(const string& symbol){
     return isNumber;
 }
 
-bool Utility::isOperator(const string& c){
+bool Utility::is_operator(const string& c){
     return(c == "+" || c == "-" || c == "*" || c == "/");
 }

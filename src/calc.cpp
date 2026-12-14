@@ -4,12 +4,12 @@
 
 using namespace std;
 
-pair<bool, double> Calc::Calculation(const std::vector<std::string>& rev_polish){
+pair<bool, double> Calc::calculation(const std::vector<std::string>& rev_polish){
     std::stack<double> number;
     Utility utility;
 
     for(auto& token : rev_polish){
-        if(utility.isOperator(token)){
+        if(utility.is_operator(token)){
             double num1,num2;
             if(number.size()<2){
                 cerr<<"Not enough digits or invalid input"<<endl;
@@ -35,7 +35,7 @@ pair<bool, double> Calc::Calculation(const std::vector<std::string>& rev_polish)
                     return {false, 0};
                 }
             }
-        }else if(utility.TryParse(token)){
+        }else if(utility.try_parse(token)){
             number.push(stod(token));
         }
     }

@@ -7,8 +7,8 @@
 class Utility{
     public:
         Utility(){}
-        bool TryParse(const std::string& symbol);
-        bool isOperator(const std::string& c);
+        bool try_parse(const std::string& symbol);
+        bool is_operator(const std::string& c);
 };
 
 #endif //INCLUDE_UTILITY_H

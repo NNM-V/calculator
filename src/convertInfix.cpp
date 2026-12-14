@@ -5,14 +5,14 @@
 using namespace std;
 
 //convert infix notation to reverse polish
-vector<string> convertInfix::infixToRPN(const vector<string>& input){
+vector<string> Convert_Infix::infix_to_rpn(const vector<string>& input){
     Utility utility;
     vector<std::string> output;
     stack<std::string> op;
     
     for(auto token : input){
         //check if it is number
-        if (utility.TryParse(token)){
+        if (utility.try_parse(token)){
             //push if it is number
             output.push_back(token);
         }else if(token == "("){
@@ -29,10 +29,10 @@ vector<string> convertInfix::infixToRPN(const vector<string>& input){
             }
             //pop parentheses from op
             op.pop();
-        }else if(utility.isOperator(token) == true){
+        }else if(utility.is_operator(token) == true){
             //check if it is operator
             //check priority of operation and push to output
-            while(!op.empty() && Priority(op.top()) >= Priority(token)){
+            while(!op.empty() && priority(op.top()) >= priority(token)){
                 output.push_back(op.top());
                 op.pop();
             }
@@ -85,7 +85,7 @@ vector<string> convertInfix::infixToRPN(const vector<string>& input){
     return adjustedOutput;
 }
 
-int convertInfix::Priority(const string& c){
+int Convert_Infix::priority(const string& c){
     if(c == "^"){
         return 3;
     }

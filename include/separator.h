@@ -5,10 +5,10 @@
 #include <string>
 #include <vector>
 
-class Separator{
+class separator{
     public:
-        Separator() {}
-        std::vector<std::string> addSpace(const std::string& input);
+        separator() {}
+        std::vector<std::string> add_space(const std::string& input);
 };
 
 #endif //INCLUDE_SEPARATOR_H

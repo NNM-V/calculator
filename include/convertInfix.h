@@ -5,11 +5,11 @@
 #include <iostream>
 #include <vector>
 
-class convertInfix{
+class Convert_Infix{
     public:
-        convertInfix(){}
-        std::vector<std::string> infixToRPN(const std::vector<std::string>& input);
-        int Priority(const std::string& c);
+        Convert_Infix(){}
+        std::vector<std::string> infix_to_rpn(const std::vector<std::string>& input);
+        int priority(const std::string& c);
 };
 
 #endif //INCLUDE_CONVERTINFIX_H

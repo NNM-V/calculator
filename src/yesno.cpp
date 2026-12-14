@@ -4,7 +4,7 @@
 
 using namespace std;
 
-string YesNo::cont(const string& message, const vector<std::string>& valid_string){
+string Continue_Menu::judge_continue(const string& message, const vector<std::string>& valid_string){
     cout<<message<<endl;
     
     string input;
