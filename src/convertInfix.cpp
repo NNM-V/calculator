@@ -59,17 +59,17 @@ vector<string> Convert_Infix::infix_to_rpn(const vector<string>& input){
     }
     */
 
-    vector<std::string> adjustedOutput;
+    vector<std::string> adjusted_output;
 
     //if the operation before and after left parentheses are "-", pop them and pushback "+"
     for (size_t i = 0; i < output.size(); i++) {
         if (output[i] == "-" && output[i - 1] == "-") {
             //delete "-"
-            adjustedOutput.pop_back();  
+            adjusted_output.pop_back();  
             // add "+" 
-            adjustedOutput.push_back("+"); 
+            adjusted_output.push_back("+"); 
         } else {
-            adjustedOutput.push_back(output[i]);
+            adjusted_output.push_back(output[i]);
         }
     }
 
@@ -82,7 +82,7 @@ vector<string> Convert_Infix::infix_to_rpn(const vector<string>& input){
     }
     */
 
-    return adjustedOutput;
+    return adjusted_output;
 }
 
 int Convert_Infix::priority(const string& c){

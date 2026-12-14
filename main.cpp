@@ -16,7 +16,7 @@ int main() {
     vector<string> rev_polish;
     Calc calc;
     Continue_Menu yn;
-    string closeApp;
+    string close_app;
 
     //continue while user input is "n"
     while (true) {
@@ -47,10 +47,10 @@ int main() {
         }
         
         //ask user to continue the app 
-        closeApp = yn.judge_continue("Do you want to close the app?(y/n):",{"y","n"});
-        if(closeApp == "n"){
+        close_app = yn.judge_continue("Do you want to close the app?(y/n):",{"y","n"});
+        if(close_app == "n"){
             continue;
-        }else if(closeApp == "y"){
+        }else if(close_app == "y"){
             break;
         }
     }

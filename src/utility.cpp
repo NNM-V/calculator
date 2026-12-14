@@ -3,21 +3,21 @@
 using namespace std;
 
 bool Utility::try_parse(const string& symbol){
-    bool isNumber = false;
+    bool is_number = false;
 
     for(char c: symbol)
     {
         if(!isdigit(c))
         {
-            isNumber = false;
+            is_number = false;
         }
         else
         {
-            isNumber = true;
+            is_number = true;
         }
     }
 
-    return isNumber;
+    return is_number;
 }
 
 bool Utility::is_operator(const string& c){
