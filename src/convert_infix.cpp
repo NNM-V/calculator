@@ -22,14 +22,14 @@ using namespace std;
  ******************************************************************************/
 vector<string> Convert_Infix::infix_to_rpn(const vector<string>& input){
     Utility utility; /* Utility class */
-    vector<std::string> output; /* vector for new string */
+    vector<std::string> new_input; /* vector for new string */
     stack<std::string> op; /* stack for parentheses*/
     
     for(auto token : input){
         //check if it is number
         if (utility.try_parse(token)){
             //push if it is number
-            output.push_back(token);
+            new_input.push_back(token);
         }else if(token == "("){
             //push if it is left parentheses
             op.push(token);
@@ -38,7 +38,7 @@ vector<string> Convert_Infix::infix_to_rpn(const vector<string>& input){
             while(!op.empty() && op.top() != "(")
             {
                 //push operation to output
-                output.push_back(op.top());
+                new_input.push_back(op.top());
                 //pop from op 
                 op.pop();
             }
@@ -48,7 +48,7 @@ vector<string> Convert_Infix::infix_to_rpn(const vector<string>& input){
             //check if it is operator
             //check priority of operation and push to output
             while(!op.empty() && priority(op.top()) >= priority(token)){
-                output.push_back(op.top());
+                new_input.push_back(op.top());
                 op.pop();
             }
             op.push(token);
@@ -61,7 +61,7 @@ vector<string> Convert_Infix::infix_to_rpn(const vector<string>& input){
     //push the remaining operation
     while(!op.empty())
     {
-        output.push_back(op.top());
+        new_input.push_back(op.top());
         op.pop();
     }
 
@@ -74,17 +74,17 @@ vector<string> Convert_Infix::infix_to_rpn(const vector<string>& input){
     }
     */
 
-    vector<std::string> adjusted_output;
+    vector<std::string> rpn;
 
     //if the operation before and after left parentheses are "-", pop them and pushback "+"
-    for (size_t i = 0; i < output.size(); i++) {
-        if (output[i] == "-" && output[i - 1] == "-") {
+    for (size_t i = 0; i < new_input.size(); i++) {
+        if (new_input[i] == "-" && new_input[i - 1] == "-") {
             //delete "-"
-            adjusted_output.pop_back();  
+            rpn.pop_back();  
             // add "+" 
-            adjusted_output.push_back("+"); 
+            rpn.push_back("+"); 
         } else {
-            adjusted_output.push_back(output[i]);
+            rpn.push_back(new_input[i]);
         }
     }
 
@@ -97,7 +97,7 @@ vector<string> Convert_Infix::infix_to_rpn(const vector<string>& input){
     }
     */
 
-    return adjusted_output;
+    return rpn;
 }
 
 /******************************************************************************
