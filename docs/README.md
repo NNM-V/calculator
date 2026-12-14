@@ -26,19 +26,22 @@ Application will supports the four basic arithmetic operations of integer, decim
 ## Directory
 ```text
 .
-├── calc.cpp
-├── calc.h
-├── convertInfix.cpp
-├── convertInfix.h
-├── main.cpp
 ├── Makefile
-├── README.md
-├── separator.cpp
-├── separator.h
-├── utility.cpp
-├── utility.h
-├── yesno.cpp
-├── yesno.h
+├── docs
+│   └── README.md
+├── include
+│   ├── calc.h
+│   ├── continue_menu.h
+│   ├── convert_infix.h
+│   ├── separator.h
+│   └── utility.h
+├── main.cpp
+└── src
+    ├── calc.cpp
+    ├── continue_menu.cpp
+    ├── convert_infix.cpp
+    ├── separator.cpp
+    └── utility.cpp
 ```
 
 ## How to Build (Linux/Mac)
