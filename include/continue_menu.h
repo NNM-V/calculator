@@ -2,7 +2,7 @@
 #define INCLUDE_YEESNO_H
 /**
  * @file    continue_menu.h
- * @brief   Judge 
+ * @brief   Judge if user input is vaild
  *
  * @author  Nanami Hardin
  * @date    2026-12-12
