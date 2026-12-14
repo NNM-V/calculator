@@ -9,7 +9,6 @@
 class Calc{
     public:
         Calc(){}
-        void ResultHandler(bool, double);
         std::pair<bool, double> Calculation(const std::vector<std::string>& rev_polish);
 };
 
