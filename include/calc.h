@@ -1,6 +1,15 @@
 #ifndef INCLUDE_CALC_H
 #define INCLUDE_CALC_H
-
+/**
+ * @file    calc.h
+ * @brief   Handles calculation
+ *
+ * @author  Nanami Hardin
+ * @date    2026-12-12
+ * @version 1.0.0
+ *
+ * @copyright Copyright (c) 2026 Nanami Hardin
+ */
 #include <iostream>
 #include <vector>
 #include <stack>
