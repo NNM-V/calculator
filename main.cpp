@@ -19,13 +19,14 @@ using namespace std;
 
 int main() {
     cout << "Welcome to calculator app!" << endl;
+    
     string input; /* user input sstring*/
     Separator sep; /* Separator Class */
     vector<string> space_input; /* user input string with space */
     Convert_Infix cinfix; /* Convert_Infix class */
     vector<string> rev_polish; /* RPN string */
     Calculation calc; /* Calc class */
-    Continue_Menu yn; /* Continue menu class */
+    Continue_Menu cont; /* Continue menu class */
     string close_app; /* Validated string */
 
     //continue while user input is "n"
@@ -56,7 +57,7 @@ int main() {
         }
         
         //ask user to continue the app 
-        close_app = yn.find_string("Do you want to close the app?(y/n):",{"y","n"});
+        close_app = cont.find_string("Do you want to close the app?(y/n):",{"y","n"});
         if(close_app == "n"){
             input.clear();
             space_input.clear();
