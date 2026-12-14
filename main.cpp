@@ -1,3 +1,13 @@
+/**
+ * @file    main.cpp
+ * @brief   main function
+ *
+ * @author  Nanami Hardin
+ * @date    2026-12-12
+ * @version 1.0.0
+ *
+ * @copyright Copyright (c) 2026 Nanami Hardin
+ */
 #include "./include/calc.h"
 #include "./include/convert_infix.h"
 #include "./include/separator.h"
@@ -9,14 +19,14 @@ using namespace std;
 
 int main() {
     cout << "Welcome to calculator app!" << endl;
-    string input;
-    separator sep;
-    vector<string> space_input;
-    Convert_Infix cinfix;
-    vector<string> rev_polish;
-    Calc calc;
-    Continue_Menu yn;
-    string close_app;
+    string input; /* user input sstring*/
+    separator sep; /* Separator Class */
+    vector<string> space_input; /* user input string with space */
+    Convert_Infix cinfix; /* Convert_Infix class */
+    vector<string> rev_polish; /* RPN string */
+    Calc calc; /* Calc class */
+    Continue_Menu yn; /* Continue menu class */
+    string close_app; /* Validated string */
 
     //continue while user input is "n"
     while (true) {
