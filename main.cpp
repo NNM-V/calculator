@@ -8,7 +8,7 @@
 using namespace std;
 
 int main() {
-    cout << "Welcome to calculator app!\n";
+    cout << "Welcome to calculator app!" << endl;
     string input;
     separator sep;
     vector<string> space_input;
@@ -20,10 +20,9 @@ int main() {
 
     //continue while user input is "n"
     while (true) {
-        
         //get user input
         do{
-            cout << "Input digit and operator: "<<endl;
+            cout << "Input digit and operator: " << endl;
             getline(cin,input);
         }while(input.empty());
         

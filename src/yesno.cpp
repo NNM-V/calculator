@@ -5,7 +5,7 @@
 using namespace std;
 
 string Continue_Menu::judge_continue(const string& message, const vector<std::string>& valid_string){
-    cout<<message<<endl;
+    cout << message << endl;
     
     string input;
 

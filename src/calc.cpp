@@ -11,8 +11,8 @@ pair<bool, double> Calc::calculation(const std::vector<std::string>& rev_polish)
     for(auto& token : rev_polish){
         if(utility.is_operator(token)){
             double num1,num2;
-            if(number.size()<2){
-                cerr<<"Not enough digits or invalid input"<<endl;
+            if(number.size() < 2){
+                cerr << "Not enough digits or invalid input" << endl;
                 return {false, 0};
             }
            
@@ -31,7 +31,7 @@ pair<bool, double> Calc::calculation(const std::vector<std::string>& rev_polish)
                 if (num1 != 0){
                     number.push(num2 / num1);
                 }else {
-                    cerr<<"Invalid input"<<endl;
+                    cerr << "Invalid input" << endl;
                     return {false, 0};
                 }
             }
