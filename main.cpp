@@ -58,6 +58,10 @@ int main() {
         //ask user to continue the app 
         close_app = yn.find_string("Do you want to close the app?(y/n):",{"y","n"});
         if(close_app == "n"){
+            input.clear();
+            space_input.clear();
+            rev_polish.clear();
+            close_app.clear();
             continue;
         }else if(close_app == "y"){
             break;
