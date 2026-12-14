@@ -51,7 +51,7 @@ Application will supports the four basic arithmetic operations of integer, decim
 
 3.Build the program on your terminal with command below:
 ```bash
-    make
+    make all
 ```
 
 4.Run program with command below:
@@ -68,7 +68,7 @@ Application will supports the four basic arithmetic operations of integer, decim
 
 3.Build the program on your terminal with command below:
 ```bash
-    make
+    make all
 ```
 
 4.Run program with command below:
