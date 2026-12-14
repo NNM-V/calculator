@@ -47,36 +47,36 @@ Application will supports the four basic arithmetic operations of integer, decim
 ## How to Build (Linux/Mac)
 1.Clone the repository to your local environment on terminal.
 ```bash
-    git clone https://github.com/NNM-V/calculator.git
+git clone https://github.com/NNM-V/calculator.git
 ```
 
 2.Move to the project directory on terminal.
 
 3.Build the program on your terminal with command below:
 ```bash
-    make all
+make all
 ```
 
 4.Run program with command below:
 ```bash
-    ./main
+./main
 ```
 ## How to Build (Windows)
 1.Clone the repository to your local environment on terminal or command prompt.
 ```bash
-    git clone https://github.com/NNM-V/calculator.git
+git clone https://github.com/NNM-V/calculator.git
 ```
 
 2.Move to the project directory on terminal.
 
 3.Build the program on your terminal with command below:
 ```bash
-    make all
+make all
 ```
 
 4.Run program with command below:
 ```bash
-    ./main.exe
+./main.exe
 ```
 
 ## How to Use
