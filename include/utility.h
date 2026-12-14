@@ -16,7 +16,7 @@
 class Utility{
     public:
         Utility(){}
-        bool try_parse(const std::string& symbol);
+        bool is_digit(const std::string& symbol);
         bool is_operator(const std::string& c);
 };
 

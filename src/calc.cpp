@@ -53,7 +53,7 @@ pair<bool, double> Calc::calculation(const std::vector<std::string>& rev_polish)
                     return {false, 0};
                 }
             }
-        }else if(utility.try_parse(token)){
+        }else if(utility.is_digit(token)){
             // Push number to stack
             number.push(stod(token));
         }

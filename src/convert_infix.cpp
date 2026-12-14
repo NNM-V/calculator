@@ -27,7 +27,7 @@ vector<string> Convert_Infix::infix_to_rpn(const vector<string>& input){
     
     for(auto token : input){
         //check if it is number
-        if (utility.try_parse(token)){
+        if (utility.is_digit(token)){
             //push if it is number
             new_input.push_back(token);
         }else if(token == "("){

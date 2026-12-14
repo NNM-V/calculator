@@ -13,12 +13,12 @@
 using namespace std;
 
 /******************************************************************************
- * @fn      try_parse
+ * @fn      is_digit
  * @brief   Checks if character is number
  * @param   symbol : character
  * @return  if symbol is number or not
  ******************************************************************************/
-bool Utility::try_parse(const string& symbol){
+bool Utility::is_digit(const string& symbol){
     bool is_number = false;
 
     for(char c: symbol)
