@@ -1,14 +1,29 @@
+/**
+ * @file    convert_infix.cpp
+ * @brief   Change user input into reverse polish notaion
+ *
+ * @author  Nanami Hardin
+ * @date    2026-12-12
+ * @version 1.0.0
+ *
+ * @copyright Copyright (c) 2026 Nanami Hardin
+ */
 #include "../include/convert_infix.h"
 #include "../include/utility.h"
 #include <stack>
 
 using namespace std;
 
-//convert infix notation to reverse polish
+/******************************************************************************
+ * @fn      infix_to_rpn
+ * @brief   Convert infix notation to reverse polish
+ * @param   input : user input
+ * @return  RPN string
+ ******************************************************************************/
 vector<string> Convert_Infix::infix_to_rpn(const vector<string>& input){
-    Utility utility;
-    vector<std::string> output;
-    stack<std::string> op;
+    Utility utility; /* Utility class */
+    vector<std::string> output; /* vector for new string */
+    stack<std::string> op; /* stack for parentheses*/
     
     for(auto token : input){
         //check if it is number
@@ -85,6 +100,12 @@ vector<string> Convert_Infix::infix_to_rpn(const vector<string>& input){
     return adjusted_output;
 }
 
+/******************************************************************************
+ * @fn      priority
+ * @brief   Check priority between the operator
+ * @param   c : user input
+ * @return  priority level
+ ******************************************************************************/
 int Convert_Infix::priority(const string& c){
     if(c == "^"){
         return 3;
