@@ -1,5 +1,5 @@
-#include "include/convertInfix.h"
-#include "include/utility.h"
+#include "../include/convertInfix.h"
+#include "../include/utility.h"
 #include <stack>
 
 using namespace std;
