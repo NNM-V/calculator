@@ -14,9 +14,9 @@
 #include <string>
 #include <vector>
 
-class separator{
+class Separator{
     public:
-        separator() {}
+        Separator() {}
         std::vector<std::string> add_space(const std::string& input);
 };
 

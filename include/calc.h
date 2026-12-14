@@ -15,9 +15,9 @@
 #include <stack>
 #include <functional>
 
-class Calc{
+class Calculation{
     public:
-        Calc(){}
+        Calculation(){}
         std::pair<bool, double> calculation(const std::vector<std::string>& rev_polish);
 };
 

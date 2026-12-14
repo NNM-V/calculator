@@ -19,7 +19,7 @@ using namespace std;
  * @param   rev_polish : user input in reverse polish notation
  * @return  Bool of calculation success, calculation result
  ******************************************************************************/
-pair<bool, double> Calc::calculation(const std::vector<std::string>& rev_polish){
+pair<bool, double> Calculation::calculation(const std::vector<std::string>& rev_polish){
     std::stack<double> number; /* stack to push rev_polish */
     Utility utility; /* Utility class */
 

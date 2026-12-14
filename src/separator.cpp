@@ -20,7 +20,7 @@ using namespace std;
  * @param   input : user input
  * @return  user input with space in between
  ******************************************************************************/
-vector<string> separator::add_space(const string& input){  
+vector<string> Separator::add_space(const string& input){  
     ostringstream oss; /* string stream to add space */
 
     //add space between string

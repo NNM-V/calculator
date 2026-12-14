@@ -20,11 +20,11 @@ using namespace std;
 int main() {
     cout << "Welcome to calculator app!" << endl;
     string input; /* user input sstring*/
-    separator sep; /* Separator Class */
+    Separator sep; /* Separator Class */
     vector<string> space_input; /* user input string with space */
     Convert_Infix cinfix; /* Convert_Infix class */
     vector<string> rev_polish; /* RPN string */
-    Calc calc; /* Calc class */
+    Calculation calc; /* Calc class */
     Continue_Menu yn; /* Continue menu class */
     string close_app; /* Validated string */
 
