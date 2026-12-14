@@ -19,7 +19,7 @@ using namespace std;
  * @brief   Get user input and check if the input is valid
  * @param   message : string to output to console
  * @param   valid_string: vaild string
- * @return  Bool of calculation success, calculation result
+ * @return  input if vaild, otherwide error message
  ******************************************************************************/
 string Continue_Menu::find_string(const string& message, const vector<std::string>& valid_string){
     cout << message << endl;
