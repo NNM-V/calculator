@@ -1,6 +1,6 @@
 
 #include "include/calc.h"
-#include "include/cutility.h"
+#include "include/utility.h"
 
 using namespace std;
 
