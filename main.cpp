@@ -1,7 +1,7 @@
 #include "./include/calc.h"
-#include "./include/convertInfix.h"
+#include "./include/convert_infix.h"
 #include "./include/separator.h"
-#include "./include/yesno.h"
+#include "./include/continue_menu.h"
 #include <iostream>
 #include <vector>
 

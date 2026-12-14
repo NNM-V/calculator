@@ -3,7 +3,7 @@ CXXFLAGS = -std=c++17 -Wall -Wextra -g
 INCDIR  = -I../include
 TARGET = main
 
-SRCS = main.cpp ./src/convertInfix.cpp ./src/calc.cpp ./src/separator.cpp ./src/utility.cpp ./src/yesno.cpp
+SRCS = main.cpp ./src/convert_infix.cpp ./src/calc.cpp ./src/separator.cpp ./src/utility.cpp ./src/continue_menu.cpp
 
 OBJS    = $(SRCS:.cpp=.o)
 

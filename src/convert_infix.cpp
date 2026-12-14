@@ -1,4 +1,4 @@
-#include "../include/convertInfix.h"
+#include "../include/convert_infix.h"
 #include "../include/utility.h"
 #include <stack>
 
